@@ -1,5 +1,6 @@
 {
   "name": "@asterism/config",
+  "description": "Shared TypeScript and ESLint configuration for Asterism.",
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
